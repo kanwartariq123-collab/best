@@ -1,2 +1,5 @@
 # best
-my first one ....... Author-rabbit_fire
+
+## My Git Journey 🚀
+
+Learning Git with Rabbit.
