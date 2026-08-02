@@ -2,4 +2,4 @@
 
 ## My Git Journey 🚀
 
-Learning Git with Rabbit.
+Learning Git with chatgpt.
